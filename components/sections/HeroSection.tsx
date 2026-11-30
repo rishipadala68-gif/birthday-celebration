@@ -128,15 +128,13 @@ export const HeroSection = () => {
 
         <div className="mt-1 xs:mt-3 sm:mt-6 shrink-0">
           <div className="h-px w-16 xs:w-20 bg-[#9C7A3F]" />
-          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">
-            I wishhh youuu coulddd borrowww myyy eyesss forrr a momenttt, sooo youuhh coulddd seee howww muchhh happinessss yourr existencee bringsss intoo my lifeee. You mayyy never realiseee howw manyyy off myyy ordinaryyy daysss you've made speciallll, howw manyyy smilesss you've unknowingly givennn meee, andd how muchh spaceee you'vee foundd innn myyy hearttt.
+          <p className="hero-body mt-2 xs:mt-3 sm:mt-6 max-w-sm sm:max-w-sm text-[13px] xs:text-[14px] sm:text-base leading-[1.55] sm:leading-[1.65] text-[#2c2c26]">I wishhh youuu coulddd borrowww myyy eyesss forrr a momenttt, sooo youuhh coulddd seee howww muchhh happinessss yourr existencee bringsss intoo my lifeee. You mayyy never realiseee howw manyyy off myyy ordinaryyy daysss you've made speciallll, howw manyyy smilesss you've unknowingly givennn meee, andd how muchh spaceee you'vee foundd innn myyy hearttt.
 
 I don't knowww whattt I did to deservee someonee likee youuu, butt I'm endlesslyyy gratefulll thatt this lifee broughttt mee to youuu. I hopeee the worlddd givesss youuu all theee happinessss youuu sometimesss forgettt youuu deserveee.(THAT"S ME)
 
 Andd noo matterrr howw manyy birthdaysss passsss, I hopee I gettt tooo reminddd youuu howww specialll you aree too mee, againn andd againnn.
 
-Happyyyy Birthdayyyy, too myy favouriteee personn.. ❤️
-          </p>
+Happyyyy Birthdayyyy, too myy favouriteee personn.. ❤️</p>
         </div>
       </div>
 
